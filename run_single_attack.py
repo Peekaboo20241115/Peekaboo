@@ -37,6 +37,9 @@ def run_single_attack(
     elif dataset_name == "lucene":
         dataset_path = './datasets/lucene.pkl'
         begin_data = "1 Feb 2002 00:00:00 +0000"
+    elif dataset_name == "wikipedia":
+        dataset_path = './datasets/wikipedia.pkl'
+        begin_data = "1 Jan 2001 00:00:00 +0000"
     else:
         assert False, "Invalid dataset_name"
     query_id_multi_window_list, query_doc_multi_window_list, F_sim_multi_window, V_sim_multi_window, C_sim_multi_window, attacker_doc_number_list = \
